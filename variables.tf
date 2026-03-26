@@ -23,8 +23,3 @@ variable "irsa_role_arn" {
   type        = string
   default     = "arn:aws:iam::xxxxx:role/aws-load-balancer-controller-irsa-xxxxxxx"
 }
-variable "backend_security_group_arn" {
-  description = "The ARN of the security group to be used by the AWS Load Balancer Controller"
-  type        = string
-  default     = "sg-xxxxxxxxxxxxxxxx"
-}
