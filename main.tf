@@ -56,6 +56,10 @@ resource "helm_release" "lb_controller" {
     {
       name  = "enableManageBackendSecurityGroupRules"
       value = "true"
+    },
+    {
+      name  = "defaultTargetType"
+      value = "instance"
     }
   ]
 }
